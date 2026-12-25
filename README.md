@@ -116,6 +116,7 @@ Plain Text
 1,000 characters
 150-character overlap
 The overlap preserves contextual continuity across chunk boundaries.
+Final implementation: The published scripts use 50-word chunks with a 10-word overlap and adaptive retrieval (Top-K = 5 factual / 8 creative), as detailed in Section 6 of the whitepaper.
 Embedding Selection
 Qwen3-Embedding-4B was selected over MiniLM after evaluation against:
 Alias resolution
